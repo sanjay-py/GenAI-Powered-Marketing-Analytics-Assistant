@@ -1,0 +1,2027 @@
+2026-01-29 18:07:40,982 - analytics.redshift_manager - INFO - Executing SQL: SELECT count(*) FROM sanjay.campaign_performance
+2026-01-29 18:07:41,553 - analytics.redshift_manager - INFO - Query successful. Rows returned: 1
+2026-01-29 18:08:03,645 - llm.intent_parser - INFO - Received query: Yearly trend
+2026-01-29 18:08:30,746 - llm.intent_parser - INFO - Received query: Yearly trend
+2026-01-29 18:09:07,679 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-01-29 18:09:12,437 - analytics.redshift_manager - INFO - Executing SQL: 
+    SELECT 
+        year as time_period,
+        SUM(spend) as total_spend,
+        SUM(revenue) as total_revenue,
+        SUM(conversions) as total_conversions,
+        CASE WHEN SUM(spend) > 0 
+             THEN (SUM(revenue) - SUM(spend)) / SUM(spend) 
+             ELSE 0 END as roi
+    FROM sanjay.tbl_f_performance
+    GROUP BY 1
+    ORDER BY 1 ASC
+    
+2026-01-29 18:09:14,872 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-01-29 18:09:19,001 - analytics.redshift_manager - INFO - Executing SQL: 
+    SELECT 
+        year as time_period,
+        SUM(spend) as total_spend,
+        SUM(revenue) as total_revenue,
+        SUM(conversions) as total_conversions,
+        CASE WHEN SUM(spend) > 0 
+             THEN (SUM(revenue) - SUM(spend)) / SUM(spend) 
+             ELSE 0 END as roi
+    FROM sanjay.tbl_f_performance
+    GROUP BY 1
+    ORDER BY 1 ASC
+    
+2026-01-29 18:12:06,532 - llm.intent_parser - INFO - Received query: Yearly trend
+2026-01-29 18:12:43,906 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-01-29 18:12:48,395 - analytics.redshift_manager - INFO - Executing SQL: 
+    SELECT 
+        year as time_period,
+        SUM(spend) as total_spend,
+        SUM(revenue) as total_revenue,
+        SUM(conversions) as total_conversions,
+        CASE WHEN SUM(spend) > 0 
+             THEN (SUM(revenue) - SUM(spend)) / SUM(spend) 
+             ELSE 0 END as roi
+    FROM sanjay.campaign_performance
+    GROUP BY 1
+    ORDER BY 1 ASC
+    
+2026-01-29 18:12:49,445 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-01-29 18:31:50,712 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-01-29 18:32:44,122 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-01-29 18:32:50,949 - analytics.redshift_manager - INFO - Executing SQL: 
+    SELECT 
+        year as time_period,
+        SUM(spend) as total_spend,
+        SUM(revenue) as total_revenue,
+        SUM(conversions) as total_conversions,
+        CASE WHEN SUM(spend) > 0 
+             THEN (SUM(revenue) - SUM(spend)) / SUM(spend) 
+             ELSE 0 END as roi
+    FROM sanjay.campaign_performance
+    GROUP BY 1
+    ORDER BY 1 ASC
+    
+2026-01-29 18:32:51,544 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-01-29 19:26:01,589 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-01-29 21:03:41,310 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-01-29 21:04:17,229 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-01-29 21:04:20,733 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-01-29 21:55:45,823 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-01-29 21:56:21,329 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-01-29 21:56:26,164 - analytics.redshift_manager - INFO - Executing SQL: 
+    SELECT 
+        year as time_period,
+        SUM(spend) as total_spend,
+        SUM(revenue) as total_revenue,
+        SUM(conversions) as total_conversions,
+        CASE WHEN SUM(spend) > 0 
+             THEN (SUM(revenue) - SUM(spend)) / SUM(spend) 
+             ELSE 0 END as roi
+    FROM sanjay.campaign_performance
+    GROUP BY 1
+    ORDER BY 1 ASC
+    
+2026-01-29 21:56:26,832 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-01-29 22:03:24,904 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-01-29 22:04:05,615 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-01-29 22:04:10,564 - analytics.redshift_manager - INFO - Executing SQL: 
+    SELECT 
+        year as time_period,
+        SUM(spend) as total_spend,
+        SUM(revenue) as total_revenue,
+        SUM(conversions) as total_conversions,
+        CASE WHEN SUM(spend) > 0 
+             THEN (SUM(revenue) - SUM(spend)) / SUM(spend) 
+             ELSE 0 END as roi
+    FROM sanjay.campaign_performance
+    GROUP BY 1
+    ORDER BY 1 ASC
+    
+2026-01-29 22:04:11,183 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-01-29 22:30:42,201 - llm.intent_parser - INFO - Received query: How did our revenue weekly yearly?
+2026-01-29 22:31:13,031 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "week"}
+2026-01-29 22:31:17,631 - analytics.redshift_manager - INFO - Executing SQL: 
+    SELECT 
+        week as time_period,
+        SUM(spend) as total_spend,
+        SUM(revenue) as total_revenue,
+        SUM(conversions) as total_conversions,
+        CASE WHEN SUM(spend) > 0 
+             THEN (SUM(revenue) - SUM(spend)) / SUM(spend) 
+             ELSE 0 END as roi
+    FROM sanjay.campaign_performance
+    GROUP BY 1
+    ORDER BY 1 ASC
+    
+2026-01-29 22:31:18,655 - analytics.redshift_manager - INFO - Query successful. Rows returned: 35
+2026-01-29 23:00:26,951 - llm.intent_parser - INFO - Received query: How did our revenue weekly yearly?
+2026-01-29 23:16:05,498 - llm.intent_parser - INFO - Received query: How did our revenue weekly yearly?
+2026-01-30 02:17:27,237 - llm.intent_parser - ERROR - Failed to parse intent: timed out waiting for llama runner to start - progress 0.27 -  (status code: 500)
+2026-01-30 09:45:55,343 - llm.intent_parser - ERROR - Failed to parse intent: timed out waiting for llama runner to start - progress 0.30 -  (status code: 500)
+2026-01-30 09:46:01,491 - llm.intent_parser - INFO - Received query: How did our revenue weekly yearly?
+2026-01-30 09:46:33,456 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "week"}
+2026-01-31 13:33:46,163 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-01-31 13:33:48,020 - llm.intent_parser - ERROR - Failed to parse intent: model requires more system memory (4.6 GiB) than is available (3.7 GiB) (status code: 500)
+2026-01-31 13:40:22,543 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-01-31 13:40:22,699 - llm.intent_parser - ERROR - Failed to parse intent: model requires more system memory (3.5 GiB) than is available (3.2 GiB) (status code: 500)
+2026-01-31 13:43:43,093 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-01-31 13:44:09,426 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-01-31 13:44:14,694 - analytics.redshift_manager - INFO - Executing SQL: 
+    SELECT 
+        year as time_period,
+        SUM(spend) as total_spend,
+        SUM(revenue) as total_revenue,
+        SUM(conversions) as total_conversions,
+        CASE WHEN SUM(spend) > 0 
+             THEN (SUM(revenue) - SUM(spend)) / SUM(spend) 
+             ELSE 0 END as roi
+    FROM sanjay.campaign_performance
+    GROUP BY 1
+    ORDER BY 1 ASC
+    
+2026-01-31 13:44:15,480 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-01-31 15:27:51,308 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-01-31 16:42:34,813 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-01-31 16:42:49,739 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-01-31 16:42:52,294 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-01-31 17:52:40,048 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-01-31 17:52:57,395 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-01-31 17:53:01,863 - analytics.redshift_manager - INFO - Executing SQL: 
+    SELECT 
+        year as time_period,
+        SUM(spend) as total_spend,
+        SUM(revenue) as total_revenue,
+        SUM(conversions) as total_conversions,
+        CASE WHEN SUM(spend) > 0 
+             THEN (SUM(revenue) - SUM(spend)) / SUM(spend) 
+             ELSE 0 END as roi
+    FROM sanjay.campaign_performance
+    GROUP BY 1
+    ORDER BY 1 ASC
+    
+2026-01-31 17:53:02,450 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-01-31 17:53:42,698 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-01-31 17:54:08,197 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-01-31 17:54:12,682 - analytics.redshift_manager - INFO - Executing SQL: 
+    SELECT 
+        year as time_period,
+        SUM(spend) as total_spend,
+        SUM(revenue) as total_revenue,
+        SUM(conversions) as total_conversions,
+        CASE WHEN SUM(spend) > 0 
+             THEN (SUM(revenue) - SUM(spend)) / SUM(spend) 
+             ELSE 0 END as roi
+    FROM sanjay.campaign_performance
+    GROUP BY 1
+    ORDER BY 1 ASC
+    
+2026-01-31 17:54:13,270 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-01-31 17:55:02,757 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-01-31 17:55:15,268 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-01-31 17:55:19,892 - analytics.redshift_manager - INFO - Executing SQL: 
+    SELECT 
+        year as time_period,
+        SUM(spend) as total_spend,
+        SUM(revenue) as total_revenue,
+        SUM(conversions) as total_conversions,
+        CASE WHEN SUM(spend) > 0 
+             THEN (SUM(revenue) - SUM(spend)) / SUM(spend) 
+             ELSE 0 END as roi
+    FROM sanjay.campaign_performance
+    GROUP BY 1
+    ORDER BY 1 ASC
+    
+2026-01-31 17:55:20,535 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-01-31 19:07:41,112 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-01-31 22:01:46,442 - llm.intent_parser - ERROR - Failed to parse intent: timed out waiting for llama runner to start - progress 0.00 -  (status code: 500)
+2026-01-31 22:01:47,921 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-01-31 22:06:32,447 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-01-31 22:06:59,859 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-01-31 22:07:03,458 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-02-01 00:01:09,331 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-02-01 00:35:54,610 - llm.intent_parser - ERROR - Failed to parse intent: timed out waiting for llama runner to start - progress 0.31 -  (status code: 500)
+2026-02-01 00:35:56,491 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-02-01 03:32:10,313 - llm.intent_parser - ERROR - Failed to parse intent: timed out waiting for llama runner to start - progress 0.00 -  (status code: 500)
+2026-02-01 10:59:59,151 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-02-01 11:00:26,186 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-02-01 11:00:36,477 - analytics.redshift_manager - INFO - Executing SQL: 
+    SELECT 
+        year as time_period,
+        SUM(spend) as total_spend,
+        SUM(revenue) as total_revenue,
+        SUM(conversions) as total_conversions,
+        CASE WHEN SUM(spend) > 0 
+             THEN (SUM(revenue) - SUM(spend)) / SUM(spend) 
+             ELSE 0 END as roi
+    FROM sanjay.campaign_performance
+    GROUP BY 1
+    ORDER BY 1 ASC
+    
+2026-02-01 11:00:37,527 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-02-01 11:55:50,718 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-02-01 11:58:04,898 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-02-01 11:58:23,616 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-02-01 11:58:27,750 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-02-01 11:58:28,303 - analytics.redshift_manager - INFO - Executing SQL: 
+    SELECT 
+        year as time_period,
+        SUM(spend) as total_spend,
+        SUM(revenue) as total_revenue,
+        SUM(conversions) as total_conversions,
+        CASE WHEN SUM(spend) > 0 
+             THEN (SUM(revenue) - SUM(spend)) / SUM(spend) 
+             ELSE 0 END as roi
+    FROM sanjay.campaign_performance
+    GROUP BY 1
+    ORDER BY 1 ASC
+    
+2026-02-01 11:58:28,976 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-02-01 11:58:32,407 - analytics.redshift_manager - INFO - Executing SQL: 
+    SELECT 
+        year as time_period,
+        SUM(spend) as total_spend,
+        SUM(revenue) as total_revenue,
+        SUM(conversions) as total_conversions,
+        CASE WHEN SUM(spend) > 0 
+             THEN (SUM(revenue) - SUM(spend)) / SUM(spend) 
+             ELSE 0 END as roi
+    FROM sanjay.campaign_performance
+    GROUP BY 1
+    ORDER BY 1 ASC
+    
+2026-02-01 11:58:32,968 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-02-01 16:04:29,352 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-02-01 16:04:55,972 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-02-01 16:05:04,112 - analytics.redshift_manager - INFO - Executing SQL: 
+    SELECT 
+        year as time_period,
+        SUM(spend) as total_spend,
+        SUM(revenue) as total_revenue,
+        SUM(conversions) as total_conversions,
+        CASE WHEN SUM(spend) > 0 
+             THEN (SUM(revenue) - SUM(spend)) / SUM(spend) 
+             ELSE 0 END as roi
+    FROM sanjay.campaign_performance
+    GROUP BY 1
+    ORDER BY 1 ASC
+    
+2026-02-01 16:05:05,607 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-02-01 17:47:42,522 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-02-01 17:48:10,190 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-02-01 17:54:12,241 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-02-01 17:54:32,886 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-02-01 17:54:40,557 - analytics.redshift_manager - INFO - Executing SQL: 
+    SELECT 
+        year as time_period,
+        SUM(spend) as total_spend,
+        SUM(revenue) as total_revenue,
+        SUM(conversions) as total_conversions,
+        CASE WHEN SUM(spend) > 0 
+             THEN (SUM(revenue) - SUM(spend)) / SUM(spend) 
+             ELSE 0 END as roi
+    FROM sanjay.campaign_performance
+    GROUP BY 1
+    ORDER BY 1 ASC
+    
+2026-02-01 17:54:41,521 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-02-01 21:01:32,806 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-02-01 21:01:52,007 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-02-01 21:01:57,482 - analytics.redshift_manager - INFO - Executing SQL: 
+    SELECT 
+        year as time_period,
+        SUM(spend) as total_spend,
+        SUM(revenue) as total_revenue,
+        SUM(conversions) as total_conversions,
+        CASE WHEN SUM(spend) > 0 
+             THEN (SUM(revenue) - SUM(spend)) / SUM(spend) 
+             ELSE 0 END as roi
+    FROM sanjay.campaign_performance
+    GROUP BY 1
+    ORDER BY 1 ASC
+    
+2026-02-01 21:01:58,049 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-02-01 22:04:06,240 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-02-01 22:04:09,188 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-02-01 22:04:22,226 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-02-01 22:04:24,155 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-02-01 22:04:27,082 - analytics.redshift_manager - INFO - Executing SQL: 
+    SELECT 
+        year as time_period,
+        SUM(spend) as total_spend,
+        SUM(revenue) as total_revenue,
+        SUM(conversions) as total_conversions,
+        CASE WHEN SUM(spend) > 0 
+             THEN (SUM(revenue) - SUM(spend)) / SUM(spend) 
+             ELSE 0 END as roi
+    FROM sanjay.campaign_performance
+    GROUP BY 1
+    ORDER BY 1 ASC
+    
+2026-02-01 22:04:27,675 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-02-01 22:04:28,078 - analytics.redshift_manager - INFO - Executing SQL: 
+    SELECT 
+        year as time_period,
+        SUM(spend) as total_spend,
+        SUM(revenue) as total_revenue,
+        SUM(conversions) as total_conversions,
+        CASE WHEN SUM(spend) > 0 
+             THEN (SUM(revenue) - SUM(spend)) / SUM(spend) 
+             ELSE 0 END as roi
+    FROM sanjay.campaign_performance
+    GROUP BY 1
+    ORDER BY 1 ASC
+    
+2026-02-01 22:04:28,663 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-02-01 22:06:12,254 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-02-01 22:06:21,217 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-02-01 22:06:26,040 - analytics.redshift_manager - INFO - Executing SQL: 
+    SELECT 
+        year as time_period,
+        SUM(spend) as total_spend,
+        SUM(revenue) as total_revenue,
+        SUM(conversions) as total_conversions,
+        CASE WHEN SUM(spend) > 0 
+             THEN (SUM(revenue) - SUM(spend)) / SUM(spend) 
+             ELSE 0 END as roi
+    FROM sanjay.campaign_performance
+    GROUP BY 1
+    ORDER BY 1 ASC
+    
+2026-02-01 22:06:26,580 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-02-01 22:10:45,329 - llm.intent_parser - INFO - Received query: How did our revenue trend yearly?
+2026-02-01 22:10:57,400 - llm.intent_parser - INFO - LLM Raw Output: {"intent": "trend_analysis", "grain": "year"}
+2026-02-01 22:11:01,826 - analytics.redshift_manager - INFO - Executing SQL: 
+    SELECT 
+        year as time_period,
+        SUM(spend) as total_spend,
+        SUM(revenue) as total_revenue,
+        SUM(conversions) as total_conversions,
+        CASE WHEN SUM(spend) > 0 
+             THEN (SUM(revenue) - SUM(spend)) / SUM(spend) 
+             ELSE 0 END as roi
+    FROM sanjay.campaign_performance
+    GROUP BY 1
+    ORDER BY 1 ASC
+    
+2026-02-01 22:11:02,364 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-02-04 18:28:28,038 - llm.sql_generator - INFO - Generating SQL for: Total revenue by channel for year 2023
+2026-02-04 18:29:45,940 - llm.sql_generator - INFO - Generating SQL for: Total revenue by channel for year 2023
+2026-02-04 18:30:21,274 - llm.sql_generator - INFO - Generating SQL for: Total revenue by channel for year 2023
+2026-02-04 18:30:26,798 - llm.sql_generator - INFO - Generated SQL: SELECT channel_name, SUM(revenue) AS total_revenue FROM sanjay.channels JOIN sanjay.campaign_performance ON sanjay.channels.channel_id = sanjay.campaign_performance.channel_id WHERE date LIKE '2023%' GROUP BY channel_name
+2026-02-04 18:30:31,551 - analytics.redshift_manager - INFO - Executing SQL: SELECT channel_name, SUM(revenue) AS total_revenue FROM sanjay.channels JOIN sanjay.campaign_performance ON sanjay.channels.channel_id = sanjay.campaign_performance.channel_id WHERE date LIKE '2023%' GROUP BY channel_name
+2026-02-04 18:30:33,017 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-02-04 18:39:51,557 - llm.sql_generator - INFO - Generating SQL for: Total revenue by channel for year 2023
+2026-02-04 18:40:19,679 - llm.sql_generator - INFO - Generated SQL: SELECT SUM(sanjay.revenue) AS total_revenue, sanjay.channel_id, sanjay.channels.channel_name 
+FROM sanjay.campaign_performance 
+JOIN sanjay.channels ON sanjay.campaign_performance.channel_id = sanjay.channels.channel_id 
+WHERE EXTRACT(YEAR FROM sanjay.date) = 2023 GROUP BY sanjay.channel_id
+2026-02-04 18:40:24,341 - analytics.redshift_manager - INFO - Executing SQL: SELECT SUM(sanjay.revenue) AS total_revenue, sanjay.channel_id, sanjay.channels.channel_name 
+FROM sanjay.campaign_performance 
+JOIN sanjay.channels ON sanjay.campaign_performance.channel_id = sanjay.channels.channel_id 
+WHERE EXTRACT(YEAR FROM sanjay.date) = 2023 GROUP BY sanjay.channel_id
+2026-02-04 18:44:03,304 - llm.sql_generator - INFO - Generating SQL for: Total revenue by channel for year 2023
+2026-02-04 18:44:29,675 - llm.sql_generator - INFO - Generated SQL: SELECT cp.channel_id, cp.channel_name, SUM(cp.revenue) AS total_revenue FROM sanjay.channels cp JOIN sanjay.campaign_performance sp ON cp.channel_id = sp.channel_id WHERE YEAR(sp.date) = 2023 GROUP BY cp.channel_id, cp.channel_name
+2026-02-04 18:44:50,757 - llm.sql_generator - INFO - Generating SQL for: Total revenue by channel for year 2023
+2026-02-04 18:45:03,126 - llm.sql_generator - INFO - Generated SQL: SELECT cp.revenue, ch.channel_name, YEAR(cp.date) AS year
+FROM sanjay.campaign_performance cp 
+JOIN sanjay.channels ch ON cp.channel_id = ch.channel_id
+WHERE YEAR(cp.date) = 2023
+GROUP BY cp.channel_id, cp.revenue, ch.channel_name
+HAVING SUM(cp.revenue) > 0
+2026-02-05 22:18:28,023 - llm.sql_generator - INFO - Generating SQL for: Total revenue by channel for year 2023
+2026-02-05 22:18:59,353 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    cp.channel_id, 
+    cp.channel_name, 
+    SUM(cp.revenue) AS total_revenue
+FROM 
+    sanjay.campaign_performance cp 
+JOIN 
+    sanjay.channels chan ON cp.channel_id = chan.channel_id 
+WHERE 
+    cp.year = 2023 
+GROUP BY 
+    cp.channel_id, cp.channel_name
+2026-02-05 22:19:04,273 - analytics.redshift_manager - INFO - Executing SQL: SELECT 
+    cp.channel_id, 
+    cp.channel_name, 
+    SUM(cp.revenue) AS total_revenue
+FROM 
+    sanjay.campaign_performance cp 
+JOIN 
+    sanjay.channels chan ON cp.channel_id = chan.channel_id 
+WHERE 
+    cp.year = 2023 
+GROUP BY 
+    cp.channel_id, cp.channel_name
+2026-02-05 22:28:38,344 - llm.sql_generator - INFO - Generating SQL for: Total revenue by channel for year 2023
+2026-02-05 22:29:21,807 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ch.channel_id, 
+    ch.channel_name, 
+    SUM(cp.revenue) AS total_revenue
+FROM sanjay.campaign_performance cp
+JOIN sanjay.channels ch ON cp.channel_id = ch.channel_id
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+WHERE cp.year = 2023
+GROUP BY ch.channel_id, ch.channel_name
+2026-02-05 22:29:26,652 - analytics.redshift_manager - INFO - Executing SQL: SELECT 
+    ch.channel_id, 
+    ch.channel_name, 
+    SUM(cp.revenue) AS total_revenue
+FROM sanjay.campaign_performance cp
+JOIN sanjay.channels ch ON cp.channel_id = ch.channel_id
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+WHERE cp.year = 2023
+GROUP BY ch.channel_id, ch.channel_name
+2026-02-05 22:29:27,819 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-02-05 22:51:02,865 - llm.sql_generator - INFO - Generating SQL for: Total revenue by channel for year 2023
+2026-02-05 22:51:55,765 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ch.channel_id, 
+    ch.channel_name, 
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.channels ch ON cp.channel_id = ch.channel_id
+WHERE cp.year = 2023
+GROUP BY ch.channel_id, ch.channel_name
+2026-02-05 22:52:00,323 - analytics.redshift_manager - INFO - Executing SQL: SELECT 
+    ch.channel_id, 
+    ch.channel_name, 
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.channels ch ON cp.channel_id = ch.channel_id
+WHERE cp.year = 2023
+GROUP BY ch.channel_id, ch.channel_name
+2026-02-05 22:52:01,907 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-02-05 22:55:16,239 - __main__ - INFO - User query: Total revenue by channel for year 2023
+2026-02-05 22:55:16,241 - __main__ - INFO - Generating SQL query...
+2026-02-05 22:55:16,241 - llm.sql_generator - INFO - Generating SQL for: Total revenue by channel for year 2023
+2026-02-05 22:55:27,988 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ch.channel_id, 
+    ch.channel_name, 
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.channels ch ON cp.channel_id = ch.channel_id
+WHERE cp.year = 2023
+GROUP BY ch.channel_id, ch.channel_name
+2026-02-05 22:55:27,989 - __main__ - INFO - SQL generated successfully. Query length: 372 characters
+2026-02-05 22:55:27,989 - __main__ - INFO - Executing query against Redshift...
+2026-02-05 22:55:32,999 - analytics.redshift_manager - INFO - Executing SQL: SELECT 
+    ch.channel_id, 
+    ch.channel_name, 
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.channels ch ON cp.channel_id = ch.channel_id
+WHERE cp.year = 2023
+GROUP BY ch.channel_id, ch.channel_name
+2026-02-05 22:55:33,640 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-02-05 22:55:33,913 - __main__ - INFO - Query executed. Rows returned: 4, Columns: ['channel_id', 'channel_name', 'revenue', 'spend', 'impressions', 'clicks', 'conversions']
+2026-02-05 22:55:33,915 - __main__ - INFO - Calculating comprehensive metrics...
+2026-02-05 22:55:33,920 - __main__ - INFO - Metrics calculated: ['Revenue', 'Spend', 'Impressions', 'Clicks', 'Conversions', 'ROI', 'Profit %', 'Profit', 'CTR', 'CVR', 'AOV']
+2026-02-05 22:55:33,921 - __main__ - INFO - User requested specific metrics: ['Revenue']
+2026-02-05 22:55:33,926 - __main__ - INFO - Displayed 1 metrics in grid layout
+2026-02-05 22:55:33,929 - __main__ - INFO - Generating visualization...
+2026-02-05 22:55:34,838 - __main__ - INFO - Visualization rendered successfully
+2026-02-05 22:55:34,841 - __main__ - INFO - Data table displayed
+2026-02-05 22:56:19,857 - __main__ - INFO - User query: Total revenue, cost by channel for year 2023
+2026-02-05 22:56:19,863 - __main__ - INFO - Generating SQL query...
+2026-02-05 22:56:19,863 - llm.sql_generator - INFO - Generating SQL for: Total revenue, cost by channel for year 2023
+2026-02-05 22:56:31,678 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ch.channel_id, 
+    ch.channel_name, 
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.channels ch ON cp.channel_id = ch.channel_id
+WHERE cp.year = 2023
+GROUP BY ch.channel_id, ch.channel_name
+2026-02-05 22:56:31,678 - __main__ - INFO - SQL generated successfully. Query length: 372 characters
+2026-02-05 22:56:31,678 - __main__ - INFO - Executing query against Redshift...
+2026-02-05 22:56:31,684 - __main__ - INFO - Query executed. Rows returned: 4, Columns: ['channel_id', 'channel_name', 'revenue', 'spend', 'impressions', 'clicks', 'conversions']
+2026-02-05 22:56:31,684 - __main__ - INFO - Calculating comprehensive metrics...
+2026-02-05 22:56:31,686 - __main__ - INFO - Metrics calculated: ['Revenue', 'Spend', 'Impressions', 'Clicks', 'Conversions', 'ROI', 'Profit %', 'Profit', 'CTR', 'CVR', 'AOV']
+2026-02-05 22:56:31,686 - __main__ - INFO - User requested specific metrics: ['Spend', 'Revenue']
+2026-02-05 22:56:31,688 - __main__ - INFO - Displayed 2 metrics in grid layout
+2026-02-05 22:56:31,689 - __main__ - INFO - Generating visualization...
+2026-02-05 22:56:31,711 - __main__ - INFO - Visualization rendered successfully
+2026-02-05 22:56:31,714 - __main__ - INFO - Data table displayed
+2026-02-05 23:00:25,363 - __main__ - INFO - User query: Total revenue, cost by channel for year 2023
+2026-02-05 23:00:25,366 - __main__ - INFO - Generating SQL query...
+2026-02-05 23:00:25,366 - llm.sql_generator - INFO - Generating SQL for: Total revenue, cost by channel for year 2023
+2026-02-05 23:00:37,584 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ch.channel_id, 
+    ch.channel_name, 
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.channels ch ON cp.channel_id = ch.channel_id
+WHERE cp.year = 2023
+GROUP BY ch.channel_id, ch.channel_name
+2026-02-05 23:00:37,584 - __main__ - INFO - SQL generated successfully. Query length: 372 characters
+2026-02-05 23:00:37,584 - __main__ - INFO - Executing query against Redshift...
+2026-02-05 23:00:42,210 - analytics.redshift_manager - INFO - Executing SQL: SELECT 
+    ch.channel_id, 
+    ch.channel_name, 
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.channels ch ON cp.channel_id = ch.channel_id
+WHERE cp.year = 2023
+GROUP BY ch.channel_id, ch.channel_name
+2026-02-05 23:00:42,868 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-02-05 23:00:43,132 - __main__ - INFO - Query executed. Rows returned: 4, Columns: ['channel_id', 'channel_name', 'revenue', 'spend', 'impressions', 'clicks', 'conversions']
+2026-02-05 23:00:43,134 - __main__ - INFO - Calculating comprehensive metrics...
+2026-02-05 23:00:43,139 - __main__ - INFO - Metrics calculated: ['Revenue', 'Spend', 'Impressions', 'Clicks', 'Conversions', 'ROI', 'Profit %', 'Profit', 'CTR', 'CVR', 'AOV']
+2026-02-05 23:00:43,141 - __main__ - INFO - User requested specific metrics: ['Revenue', 'Spend']
+2026-02-05 23:00:43,150 - __main__ - INFO - Displayed 2 metrics in grid layout
+2026-02-05 23:00:43,154 - __main__ - INFO - Generating visualization...
+2026-02-05 23:00:45,144 - __main__ - INFO - Visualization rendered successfully
+2026-02-05 23:00:45,154 - __main__ - INFO - Displaying data table with shape: (4, 7), columns: ['channel_id', 'channel_name', 'revenue', 'spend', 'impressions', 'clicks', 'conversions']
+2026-02-05 23:00:45,163 - __main__ - INFO - Data table displayed successfully
+2026-02-05 23:03:50,215 - __main__ - INFO - User query: Total revenue by channel for year 2023
+2026-02-05 23:03:50,219 - __main__ - INFO - Generating SQL query...
+2026-02-05 23:03:50,219 - llm.sql_generator - INFO - Generating SQL for: Total revenue by channel for year 2023
+2026-02-05 23:04:06,504 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ch.channel_id, 
+    ch.channel_name, 
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.channels ch ON cp.channel_id = ch.channel_id
+WHERE cp.year = 2023
+GROUP BY ch.channel_id, ch.channel_name
+2026-02-05 23:04:06,505 - __main__ - INFO - SQL generated successfully. Query length: 372 characters
+2026-02-05 23:04:06,505 - __main__ - INFO - Executing query against Redshift...
+2026-02-05 23:04:11,148 - analytics.redshift_manager - INFO - Executing SQL: SELECT 
+    ch.channel_id, 
+    ch.channel_name, 
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.channels ch ON cp.channel_id = ch.channel_id
+WHERE cp.year = 2023
+GROUP BY ch.channel_id, ch.channel_name
+2026-02-05 23:04:11,687 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-02-05 23:04:11,950 - __main__ - INFO - Query executed. Rows returned: 4, Columns: ['channel_id', 'channel_name', 'revenue', 'spend', 'impressions', 'clicks', 'conversions']
+2026-02-05 23:04:11,953 - __main__ - INFO - Calculating comprehensive metrics...
+2026-02-05 23:04:11,964 - __main__ - INFO - Metrics calculated: ['Revenue', 'Spend', 'Impressions', 'Clicks', 'Conversions', 'ROI', 'Profit %', 'Profit', 'CTR', 'CVR', 'AOV']
+2026-02-05 23:04:11,964 - __main__ - INFO - User requested specific metrics: ['Revenue']
+2026-02-05 23:04:11,969 - __main__ - INFO - Displayed 1 metrics in grid layout
+2026-02-05 23:04:11,974 - __main__ - INFO - Generating visualization...
+2026-02-05 23:04:14,452 - __main__ - INFO - Visualization rendered successfully
+2026-02-05 23:04:14,455 - __main__ - INFO - Displaying data table with shape: (4, 7), columns: ['channel_id', 'channel_name', 'revenue', 'spend', 'impressions', 'clicks', 'conversions']
+2026-02-05 23:04:14,498 - __main__ - INFO - Data table displayed successfully
+2026-02-05 23:10:00,075 - __main__ - INFO - User query: Total revenue by channel for year 2023
+2026-02-05 23:10:00,078 - __main__ - INFO - Generating SQL query...
+2026-02-05 23:10:00,078 - llm.sql_generator - INFO - Generating SQL for: Total revenue by channel for year 2023
+2026-02-05 23:11:04,619 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ch.channel_id, 
+    ch.channel_name, 
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.channels ch ON cp.channel_id = ch.channel_id
+WHERE cp.year = 2023
+GROUP BY ch.channel_id, ch.channel_name
+2026-02-05 23:11:04,621 - __main__ - INFO - SQL generated successfully. Query length: 372 characters
+2026-02-05 23:11:04,621 - __main__ - INFO - Executing query against Redshift...
+2026-02-05 23:11:09,607 - analytics.redshift_manager - INFO - Executing SQL: SELECT 
+    ch.channel_id, 
+    ch.channel_name, 
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.channels ch ON cp.channel_id = ch.channel_id
+WHERE cp.year = 2023
+GROUP BY ch.channel_id, ch.channel_name
+2026-02-05 23:11:10,253 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-02-05 23:11:10,567 - __main__ - INFO - Query executed. Rows returned: 4, Columns: ['channel_id', 'channel_name', 'revenue', 'spend', 'impressions', 'clicks', 'conversions']
+2026-02-05 23:11:10,569 - __main__ - INFO - Calculating comprehensive metrics...
+2026-02-05 23:11:10,578 - __main__ - INFO - Metrics calculated: ['Revenue', 'Spend', 'Impressions', 'Clicks', 'Conversions', 'ROI', 'Profit %', 'Profit', 'CTR', 'CVR', 'AOV']
+2026-02-05 23:11:10,578 - __main__ - INFO - User requested specific metrics: ['Revenue']
+2026-02-05 23:11:10,582 - __main__ - INFO - Displayed 1 metrics in grid layout
+2026-02-05 23:11:10,585 - __main__ - INFO - Generating visualization...
+2026-02-05 23:11:11,698 - __main__ - INFO - Visualization rendered successfully
+2026-02-05 23:11:11,707 - __main__ - INFO - Filtered table to show only requested columns: ['channel_id', 'channel_name', 'revenue']
+2026-02-05 23:11:11,708 - __main__ - INFO - Displaying data table with shape: (4, 3), columns: ['channel_id', 'channel_name', 'revenue']
+2026-02-05 23:11:11,719 - __main__ - INFO - Data table displayed successfully
+2026-02-05 23:16:22,039 - __main__ - INFO - User query: Total revenue by channel for year 2023
+2026-02-05 23:16:22,069 - __main__ - INFO - Generating SQL query...
+2026-02-05 23:16:22,072 - llm.sql_generator - INFO - Generating SQL for: Total revenue by channel for year 2023
+2026-02-05 23:37:58,730 - __main__ - INFO - User query: Total revenue by channel for year 2023
+2026-02-05 23:37:58,734 - __main__ - INFO - Generating SQL query...
+2026-02-05 23:37:58,736 - llm.sql_generator - INFO - Generating SQL for: Total revenue by channel for year 2023
+2026-02-06 10:06:48,360 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ch.channel_id, 
+    ca.campaign_name, 
+    ch.channel_name, 
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.channels ch ON cp.channel_id = ch.channel_id
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+WHERE cp.year = 2023
+GROUP BY ch.channel_id, ch.channel_name, ca.campaign_name
+2026-02-06 10:06:48,365 - __main__ - INFO - SQL generated successfully. Query length: 473 characters
+2026-02-06 10:06:48,367 - __main__ - INFO - Executing query against Redshift...
+2026-02-06 10:08:48,560 - __main__ - INFO - User query: Total revenue by channel for year 2023
+2026-02-06 10:08:48,564 - __main__ - INFO - Generating SQL query...
+2026-02-06 10:08:48,565 - llm.sql_generator - INFO - Generating SQL for: Total revenue by channel for year 2023
+2026-02-06 10:08:58,857 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ch.channel_id, 
+    ch.channel_name, 
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.channels ch ON cp.channel_id = ch.channel_id
+WHERE cp.year = 2023
+GROUP BY ch.channel_id, ch.channel_name
+2026-02-06 10:08:58,857 - __main__ - INFO - SQL generated successfully. Query length: 372 characters
+2026-02-06 10:08:58,857 - __main__ - INFO - Executing query against Redshift...
+2026-02-06 10:09:03,413 - analytics.redshift_manager - INFO - Executing SQL: SELECT 
+    ch.channel_id, 
+    ch.channel_name, 
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.channels ch ON cp.channel_id = ch.channel_id
+WHERE cp.year = 2023
+GROUP BY ch.channel_id, ch.channel_name
+2026-02-06 10:09:04,008 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-02-06 10:09:04,293 - __main__ - INFO - Query executed. Rows returned: 4, Columns: ['channel_id', 'channel_name', 'revenue', 'spend', 'impressions', 'clicks', 'conversions']
+2026-02-06 10:09:04,296 - __main__ - INFO - Calculating comprehensive metrics...
+2026-02-06 10:09:04,318 - __main__ - INFO - Metrics calculated: ['Revenue', 'Spend', 'Impressions', 'Clicks', 'Conversions', 'ROI', 'Profit %', 'Profit', 'CTR', 'CVR', 'AOV']
+2026-02-06 10:09:04,319 - __main__ - INFO - User requested specific metrics: ['Revenue']
+2026-02-06 10:09:04,324 - __main__ - INFO - Displayed 1 metrics in grid layout
+2026-02-06 10:09:04,327 - __main__ - INFO - Generating visualization...
+2026-02-06 10:09:04,443 - __main__ - INFO - Visualization rendered successfully
+2026-02-06 10:09:04,461 - __main__ - INFO - Filtered table to show only requested columns: ['channel_id', 'channel_name', 'revenue']
+2026-02-06 10:09:04,463 - __main__ - INFO - Displaying data table with shape: (4, 3), columns: ['channel_id', 'channel_name', 'revenue']
+2026-02-06 10:09:04,546 - __main__ - INFO - Data table displayed successfully
+2026-02-06 10:47:58,911 - __main__ - INFO - User query: Total revenue by channel for year 2023
+2026-02-06 10:47:58,921 - __main__ - INFO - Generating SQL query...
+2026-02-06 10:47:58,925 - llm.sql_generator - INFO - Generating SQL for: Total revenue by channel for year 2023
+2026-02-06 11:16:19,272 - __main__ - INFO - User query: Total revenue by channel for year 2023
+2026-02-06 11:16:19,278 - __main__ - INFO - Generating SQL query...
+2026-02-06 11:16:19,279 - llm.sql_generator - INFO - Generating SQL for: Total revenue by channel for year 2023
+2026-02-06 15:46:16,255 - __main__ - INFO - User query: Total revenue by channel for year 2023
+2026-02-06 15:46:16,259 - __main__ - INFO - Generating SQL query...
+2026-02-06 15:46:16,259 - llm.sql_generator - INFO - Generating SQL for: Total revenue by channel for year 2023
+2026-02-06 15:51:37,624 - __main__ - INFO - User query: Total revenue by channel for year 2023
+2026-02-06 15:51:37,628 - __main__ - INFO - Generating SQL query...
+2026-02-06 15:51:37,628 - llm.sql_generator - INFO - Generating SQL for: Total revenue by channel for year 2023
+2026-02-06 15:52:37,390 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ch.channel_id, 
+    ch.channel_name, 
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.channels ch ON cp.channel_id = ch.channel_id
+WHERE cp.year = 2023
+GROUP BY ch.channel_id, ch.channel_name
+2026-02-06 15:52:37,398 - __main__ - INFO - SQL generated successfully. Query length: 372 characters
+2026-02-06 15:52:37,400 - __main__ - INFO - Executing query against Redshift...
+2026-02-06 15:52:42,292 - analytics.redshift_manager - INFO - Executing SQL: SELECT 
+    ch.channel_id, 
+    ch.channel_name, 
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.channels ch ON cp.channel_id = ch.channel_id
+WHERE cp.year = 2023
+GROUP BY ch.channel_id, ch.channel_name
+2026-02-06 15:52:42,883 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-02-06 15:52:43,161 - __main__ - INFO - Query executed. Rows returned: 4, Columns: ['channel_id', 'channel_name', 'revenue', 'spend', 'impressions', 'clicks', 'conversions']
+2026-02-06 15:52:43,165 - __main__ - INFO - Calculating comprehensive metrics...
+2026-02-06 15:52:43,199 - __main__ - INFO - Metrics calculated: ['Revenue', 'Spend', 'Impressions', 'Clicks', 'Conversions', 'ROI', 'Profit %', 'Profit', 'CTR', 'CVR', 'AOV']
+2026-02-06 15:52:43,199 - __main__ - INFO - User requested specific metrics: ['Revenue']
+2026-02-06 15:52:43,213 - __main__ - INFO - Displayed 1 metrics in grid layout
+2026-02-06 15:52:43,217 - __main__ - INFO - Generating visualization...
+2026-02-06 15:52:43,375 - __main__ - INFO - Visualization rendered successfully
+2026-02-06 15:52:43,400 - __main__ - INFO - Filtered table to show only requested columns: ['channel_id', 'channel_name', 'revenue']
+2026-02-06 15:52:43,402 - __main__ - INFO - Displaying data table with shape: (4, 3), columns: ['channel_id', 'channel_name', 'revenue']
+2026-02-06 15:52:43,496 - __main__ - INFO - Data table displayed successfully
+2026-02-06 15:52:52,059 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ch.channel_id, 
+    ca.campaign_name, 
+    ch.channel_name, 
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+JOIN sanjay.channels ch ON cp.channel_id = ch.channel_id
+WHERE cp.year = 2023
+GROUP BY ch.channel_id, ch.channel_name, ca.campaign_name
+2026-02-06 15:52:52,061 - __main__ - INFO - SQL generated successfully. Query length: 473 characters
+2026-02-06 15:52:52,061 - __main__ - INFO - Executing query against Redshift...
+2026-02-06 17:57:07,005 - __main__ - INFO - User query: Total revenue by channel for year 2023
+2026-02-06 17:57:07,010 - __main__ - INFO - Generating SQL query...
+2026-02-06 17:57:07,011 - llm.sql_generator - INFO - Generating SQL for: Total revenue by channel for year 2023
+2026-02-06 18:00:23,643 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ch.channel_id,
+    ch.channel_name,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.channels ch ON cp.channel_id = ch.channel_id
+WHERE cp.year = 2023
+GROUP BY ch.channel_id, ch.channel_name
+2026-02-06 18:00:23,644 - __main__ - INFO - SQL generated successfully. Query length: 370 characters
+2026-02-06 18:00:23,644 - __main__ - INFO - Executing query against Redshift...
+2026-02-06 18:00:28,698 - analytics.redshift_manager - INFO - Executing SQL: SELECT 
+    ch.channel_id,
+    ch.channel_name,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.channels ch ON cp.channel_id = ch.channel_id
+WHERE cp.year = 2023
+GROUP BY ch.channel_id, ch.channel_name
+2026-02-06 18:00:29,257 - analytics.redshift_manager - INFO - Query successful. Rows returned: 4
+2026-02-06 18:00:29,560 - __main__ - INFO - Query executed. Rows returned: 4, Columns: ['channel_id', 'channel_name', 'revenue', 'spend', 'impressions', 'clicks', 'conversions']
+2026-02-06 18:00:29,564 - __main__ - INFO - Calculating comprehensive metrics...
+2026-02-06 18:00:29,580 - __main__ - INFO - Metrics calculated: ['Revenue', 'Spend', 'Impressions', 'Clicks', 'Conversions', 'ROI', 'Profit %', 'Profit', 'CTR', 'CVR', 'AOV']
+2026-02-06 18:00:29,581 - __main__ - INFO - User requested specific metrics: ['Revenue']
+2026-02-06 18:00:29,588 - __main__ - INFO - Displayed 1 metrics in grid layout
+2026-02-06 18:00:29,592 - __main__ - INFO - Generating visualization...
+2026-02-06 18:00:35,607 - __main__ - INFO - Visualization rendered successfully
+2026-02-06 18:00:35,630 - __main__ - INFO - Filtered table to show only requested columns: ['channel_id', 'channel_name', 'revenue']
+2026-02-06 18:00:35,630 - __main__ - INFO - Displaying data table with shape: (4, 3), columns: ['channel_id', 'channel_name', 'revenue']
+2026-02-06 18:00:35,732 - __main__ - INFO - Data table displayed successfully
+2026-02-06 18:05:53,797 - __main__ - INFO - User query: Total revenue by channel for year 2023
+2026-02-06 18:05:53,803 - __main__ - INFO - Generating SQL query...
+2026-02-06 18:05:53,808 - llm.sql_generator - INFO - Generating SQL for: Total revenue by channel for year 2023
+2026-02-06 18:06:05,464 - __main__ - INFO - User query: Which SKUs generate the highest revenue?
+2026-02-06 18:06:05,470 - __main__ - INFO - Generating SQL query...
+2026-02-06 18:06:05,471 - llm.sql_generator - INFO - Generating SQL for: Which SKUs generate the highest revenue?
+2026-02-06 18:09:29,208 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ch.channel_name,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.channels ch ON cp.channel_id = ch.channel_id
+WHERE cp.year = 2023
+GROUP BY ch.channel_name
+2026-02-06 18:09:29,209 - __main__ - INFO - SQL generated successfully. Query length: 336 characters
+2026-02-06 18:09:29,209 - __main__ - INFO - Executing query against Redshift...
+2026-02-06 18:09:43,678 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    cp.product_sku,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+GROUP BY cp.product_sku
+ORDER BY revenue DESC
+LIMIT 10
+2026-02-06 18:09:43,678 - __main__ - INFO - SQL generated successfully. Query length: 287 characters
+2026-02-06 18:09:43,678 - __main__ - INFO - Executing query against Redshift...
+2026-02-06 18:09:48,418 - analytics.redshift_manager - INFO - Executing SQL: SELECT 
+    cp.product_sku,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+GROUP BY cp.product_sku
+ORDER BY revenue DESC
+LIMIT 10
+2026-02-06 18:09:49,547 - analytics.redshift_manager - INFO - Query successful. Rows returned: 10
+2026-02-06 18:09:49,827 - __main__ - INFO - Query executed. Rows returned: 10, Columns: ['product_sku', 'revenue', 'spend', 'impressions', 'clicks', 'conversions']
+2026-02-06 18:09:49,828 - __main__ - INFO - Calculating comprehensive metrics...
+2026-02-06 18:09:49,830 - __main__ - INFO - Metrics calculated: ['Revenue', 'Spend', 'Impressions', 'Clicks', 'Conversions', 'ROI', 'Profit %', 'Profit', 'CTR', 'CVR', 'AOV']
+2026-02-06 18:09:49,831 - __main__ - INFO - User requested specific metrics: ['Revenue']
+2026-02-06 18:09:49,834 - __main__ - INFO - Displayed 1 metrics in grid layout
+2026-02-06 18:09:49,837 - __main__ - INFO - Generating visualization...
+2026-02-06 18:09:49,873 - __main__ - INFO - Visualization rendered successfully
+2026-02-06 18:09:49,875 - __main__ - INFO - Filtered table to show only requested columns: ['product_sku', 'revenue']
+2026-02-06 18:09:49,875 - __main__ - INFO - Displaying data table with shape: (10, 2), columns: ['product_sku', 'revenue']
+2026-02-06 18:09:49,878 - __main__ - INFO - Data table displayed successfully
+2026-02-06 18:17:08,317 - __main__ - INFO - User query: Which SKUs generate the highest revenue?
+2026-02-06 18:17:08,319 - __main__ - INFO - Generating SQL query...
+2026-02-06 18:17:08,319 - llm.sql_generator - INFO - Generating SQL for: Which SKUs generate the highest revenue?
+2026-02-06 18:22:03,591 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    cp.product_sku,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+GROUP BY cp.product_sku
+ORDER BY revenue DESC
+LIMIT 10
+2026-02-06 18:22:03,592 - __main__ - INFO - SQL generated successfully. Query length: 287 characters
+2026-02-06 18:22:03,592 - __main__ - INFO - Executing query against Redshift...
+2026-02-06 18:22:08,110 - analytics.redshift_manager - INFO - Executing SQL: SELECT 
+    cp.product_sku,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+GROUP BY cp.product_sku
+ORDER BY revenue DESC
+LIMIT 10
+2026-02-06 18:22:08,836 - analytics.redshift_manager - INFO - Query successful. Rows returned: 10
+2026-02-06 18:22:09,107 - __main__ - INFO - Query executed. Rows returned: 10, Columns: ['product_sku', 'revenue', 'spend', 'impressions', 'clicks', 'conversions']
+2026-02-06 18:22:09,114 - __main__ - INFO - Calculating comprehensive metrics...
+2026-02-06 18:22:09,116 - __main__ - INFO - Detected ranking query - showing top performer
+2026-02-06 18:22:09,156 - __main__ - INFO - Displayed top performer: TV-SMSG-55-QLED
+2026-02-06 18:22:09,161 - __main__ - INFO - Using stacked layout for wide table
+2026-02-06 18:22:09,166 - __main__ - INFO - Generating visualization...
+2026-02-06 18:22:15,360 - __main__ - INFO - Visualization rendered successfully
+2026-02-06 18:22:15,365 - __main__ - INFO - Displaying data table with shape: (10, 6), columns: ['product_sku', 'revenue', 'spend', 'impressions', 'clicks', 'conversions']
+2026-02-06 18:22:15,466 - __main__ - INFO - Data table displayed successfully
+2026-02-06 18:30:37,527 - __main__ - INFO - User query: Show me monthly revenue trends
+2026-02-06 18:30:37,534 - __main__ - INFO - Generating SQL query...
+2026-02-06 18:30:37,537 - llm.sql_generator - INFO - Generating SQL for: Show me monthly revenue trends
+2026-02-06 18:35:52,377 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    cp.year,
+    cp.month,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+GROUP BY cp.year, cp.month
+ORDER BY cp.year, cp.month
+2026-02-06 18:35:52,377 - __main__ - INFO - SQL generated successfully. Query length: 293 characters
+2026-02-06 18:35:52,378 - __main__ - INFO - Executing query against Redshift...
+2026-02-06 18:35:56,898 - analytics.redshift_manager - INFO - Executing SQL: SELECT 
+    cp.year,
+    cp.month,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+GROUP BY cp.year, cp.month
+ORDER BY cp.year, cp.month
+2026-02-06 18:35:57,942 - analytics.redshift_manager - INFO - Query successful. Rows returned: 29
+2026-02-06 18:35:58,224 - __main__ - INFO - Query executed. Rows returned: 29, Columns: ['year', 'month', 'revenue', 'spend', 'impressions', 'clicks', 'conversions']
+2026-02-06 18:35:58,224 - __main__ - INFO - Calculating comprehensive metrics...
+2026-02-06 18:35:58,227 - __main__ - INFO - Detected ranking query - showing top performer
+2026-02-06 18:35:58,251 - __main__ - INFO - Displayed top performer: 2022
+2026-02-06 18:35:58,254 - __main__ - INFO - Using stacked layout for wide table
+2026-02-06 18:35:58,257 - __main__ - INFO - Generating visualization...
+2026-02-06 18:36:01,334 - __main__ - INFO - Visualization rendered successfully
+2026-02-06 18:36:01,339 - __main__ - INFO - Displaying data table with shape: (29, 7), columns: ['Year', 'Month', 'Revenue', 'Spend', 'Impressions', 'Clicks', 'Conversions']
+2026-02-06 18:36:01,411 - __main__ - INFO - Data table displayed successfully
+2026-02-06 21:01:22,684 - __main__ - INFO - User query: Show me monthly revenue trends
+2026-02-06 21:01:22,687 - __main__ - INFO - Generating SQL query...
+2026-02-06 21:01:22,689 - llm.sql_generator - INFO - Generating SQL for: Show me monthly revenue trends
+2026-02-06 21:07:39,032 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    cp.year,
+    cp.month,
+    SUM(cp.revenue) AS revenue
+FROM sanjay.campaign_performance cp
+GROUP BY cp.year, cp.month
+ORDER BY cp.year, cp.month
+2026-02-06 21:07:39,041 - __main__ - INFO - SQL generated successfully. Query length: 155 characters
+2026-02-06 21:07:39,053 - __main__ - INFO - Executing query against Redshift...
+2026-02-06 21:07:39,116 - __main__ - ERROR - Error processing query: (psycopg2.OperationalError) could not translate host name "ea-non-prod.cxw4zfxatj9b.us-west-1.redshift.amazonaws.com" to address: Name or service not known
+
+(Background on this error at: https://sqlalche.me/e/14/e3q8)
+Traceback (most recent call last):
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\storage\in_memory_cache_storage_wrapper.py", line 87, in get
+    entry_bytes = self._read_from_mem_cache(key)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\storage\in_memory_cache_storage_wrapper.py", line 137, in _read_from_mem_cache
+    raise CacheStorageKeyNotFoundError("Key not found in mem cache")
+streamlit.runtime.caching.storage.cache_storage_protocol.CacheStorageKeyNotFoundError: Key not found in mem cache
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_data_api.py", line 634, in read_result
+    pickled_entry = self.storage.get(key)
+                    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\storage\in_memory_cache_storage_wrapper.py", line 89, in get
+    entry_bytes = self._persist_storage.get(key)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\storage\local_disk_cache_storage.py", line 155, in get
+    raise CacheStorageKeyNotFoundError(
+streamlit.runtime.caching.storage.cache_storage_protocol.CacheStorageKeyNotFoundError: Local disk cache storage is disabled (persist=None)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_utils.py", line 264, in _get_or_create_cached_value
+    cached_result = cache.read_result(value_key)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_data_api.py", line 636, in read_result
+    raise CacheKeyNotFoundError(str(e)) from e
+streamlit.runtime.caching.cache_errors.CacheKeyNotFoundError: Local disk cache storage is disabled (persist=None)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\storage\in_memory_cache_storage_wrapper.py", line 87, in get
+    entry_bytes = self._read_from_mem_cache(key)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\storage\in_memory_cache_storage_wrapper.py", line 137, in _read_from_mem_cache
+    raise CacheStorageKeyNotFoundError("Key not found in mem cache")
+streamlit.runtime.caching.storage.cache_storage_protocol.CacheStorageKeyNotFoundError: Key not found in mem cache
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_data_api.py", line 634, in read_result
+    pickled_entry = self.storage.get(key)
+                    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\storage\in_memory_cache_storage_wrapper.py", line 89, in get
+    entry_bytes = self._persist_storage.get(key)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\storage\local_disk_cache_storage.py", line 155, in get
+    raise CacheStorageKeyNotFoundError(
+streamlit.runtime.caching.storage.cache_storage_protocol.CacheStorageKeyNotFoundError: Local disk cache storage is disabled (persist=None)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_utils.py", line 312, in _handle_cache_miss
+    cached_result = cache.read_result(value_key)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_data_api.py", line 636, in read_result
+    raise CacheKeyNotFoundError(str(e)) from e
+streamlit.runtime.caching.cache_errors.CacheKeyNotFoundError: Local disk cache storage is disabled (persist=None)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\base.py", line 3371, in _wrap_pool_connect
+    return fn()
+           ^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\pool\base.py", line 327, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\pool\base.py", line 894, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\pool\base.py", line 493, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\pool\impl.py", line 145, in _do_get
+    with util.safe_reraise():
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 70, in __exit__
+    compat.raise_(
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\util\compat.py", line 211, in raise_
+    raise exception
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\pool\impl.py", line 143, in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\pool\base.py", line 273, in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\pool\base.py", line 388, in __init__
+    self.__connect()
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\pool\base.py", line 690, in __connect
+    with util.safe_reraise():
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 70, in __exit__
+    compat.raise_(
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\util\compat.py", line 211, in raise_
+    raise exception
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\pool\base.py", line 686, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\create.py", line 574, in connect
+    return dialect.connect(*cargs, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\default.py", line 598, in connect
+    return self.dbapi.connect(*cargs, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\psycopg2\__init__.py", line 135, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.OperationalError: could not translate host name "ea-non-prod.cxw4zfxatj9b.us-west-1.redshift.amazonaws.com" to address: Name or service not known
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\tmp\Data_Analysis\genai-marketing-analytics\app.py", line 31, in <module>
+    df = run_query(generated_sql)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_utils.py", line 212, in wrapper
+    return cached_func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_utils.py", line 241, in __call__
+    return self._get_or_create_cached_value(args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_utils.py", line 267, in _get_or_create_cached_value
+    return self._handle_cache_miss(cache, value_key, func_args, func_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_utils.py", line 321, in _handle_cache_miss
+    computed_value = self._info.func(*func_args, **func_kwargs)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tmp\Data_Analysis\genai-marketing-analytics\analytics\redshift_manager.py", line 29, in run_query
+    with engine.connect() as conn:
+         ^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\base.py", line 3325, in connect
+    return self._connection_cls(self, close_with_result=close_with_result)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\base.py", line 96, in __init__
+    else engine.raw_connection()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\base.py", line 3404, in raw_connection
+    return self._wrap_pool_connect(self.pool.connect, _connection)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\base.py", line 3374, in _wrap_pool_connect
+    Connection._handle_dbapi_exception_noconnection(
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\base.py", line 2208, in _handle_dbapi_exception_noconnection
+    util.raise_(
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\util\compat.py", line 211, in raise_
+    raise exception
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\base.py", line 3371, in _wrap_pool_connect
+    return fn()
+           ^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\pool\base.py", line 327, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\pool\base.py", line 894, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\pool\base.py", line 493, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\pool\impl.py", line 145, in _do_get
+    with util.safe_reraise():
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 70, in __exit__
+    compat.raise_(
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\util\compat.py", line 211, in raise_
+    raise exception
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\pool\impl.py", line 143, in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\pool\base.py", line 273, in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\pool\base.py", line 388, in __init__
+    self.__connect()
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\pool\base.py", line 690, in __connect
+    with util.safe_reraise():
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 70, in __exit__
+    compat.raise_(
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\util\compat.py", line 211, in raise_
+    raise exception
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\pool\base.py", line 686, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\create.py", line 574, in connect
+    return dialect.connect(*cargs, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\default.py", line 598, in connect
+    return self.dbapi.connect(*cargs, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\psycopg2\__init__.py", line 135, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.OperationalError: (psycopg2.OperationalError) could not translate host name "ea-non-prod.cxw4zfxatj9b.us-west-1.redshift.amazonaws.com" to address: Name or service not known
+
+(Background on this error at: https://sqlalche.me/e/14/e3q8)
+2026-02-06 22:36:16,489 - __main__ - INFO - User query: Show me monthly revenue trends
+2026-02-06 22:36:16,492 - __main__ - INFO - Generating SQL query...
+2026-02-06 22:36:16,492 - llm.sql_generator - INFO - Generating SQL for: Show me monthly revenue trends
+2026-02-06 22:39:52,827 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    cp.year,
+    cp.month,
+    SUM(cp.revenue) AS revenue
+FROM sanjay.campaign_performance cp
+GROUP BY cp.year, cp.month
+ORDER BY cp.year, cp.month
+2026-02-06 22:39:52,828 - __main__ - INFO - SQL generated successfully. Query length: 155 characters
+2026-02-06 22:39:52,829 - __main__ - INFO - Executing query against Redshift...
+2026-02-06 22:39:57,473 - analytics.redshift_manager - INFO - Executing SQL: SELECT 
+    cp.year,
+    cp.month,
+    SUM(cp.revenue) AS revenue
+FROM sanjay.campaign_performance cp
+GROUP BY cp.year, cp.month
+ORDER BY cp.year, cp.month
+2026-02-06 22:39:58,527 - analytics.redshift_manager - INFO - Query successful. Rows returned: 29
+2026-02-06 22:39:58,800 - __main__ - INFO - Query executed. Rows returned: 29, Columns: ['year', 'month', 'revenue']
+2026-02-06 22:39:58,811 - __main__ - INFO - Detected query type: time_series_monthly, KPI mode: trend_indicator
+2026-02-06 22:39:58,813 - __main__ - INFO - Displaying trend indicators
+2026-02-06 22:40:04,007 - __main__ - INFO - Using side-by-side layout for chart and table
+2026-02-06 22:40:04,010 - __main__ - INFO - Generating line chart...
+2026-02-06 22:40:04,034 - __main__ - INFO - Visualization rendered successfully
+2026-02-06 22:40:04,036 - __main__ - INFO - Displaying data table with shape: (29, 3), columns: ['Year', 'Month', 'Revenue']
+2026-02-06 22:40:04,092 - __main__ - INFO - Data table displayed successfully
+2026-02-06 22:54:36,991 - __main__ - INFO - User query: Show me monthly revenue trends
+2026-02-06 22:54:36,995 - __main__ - INFO - Generating SQL query...
+2026-02-06 22:54:36,998 - llm.sql_generator - INFO - Generating SQL for: Show me monthly revenue trends
+2026-02-06 23:00:04,986 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ca.campaign_name,
+    cp.year,
+    cp.month,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+GROUP BY ca.campaign_name, cp.year, cp.month
+ORDER BY ca.campaign_name, cp.year, cp.month;
+2026-02-06 23:00:04,988 - __main__ - INFO - SQL generated successfully. Query length: 412 characters
+2026-02-06 23:00:04,988 - __main__ - INFO - Executing query against Redshift...
+2026-02-06 23:00:11,380 - analytics.redshift_manager - INFO - Executing SQL: SELECT 
+    ca.campaign_name,
+    cp.year,
+    cp.month,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+GROUP BY ca.campaign_name, cp.year, cp.month
+ORDER BY ca.campaign_name, cp.year, cp.month;
+2026-02-06 23:00:13,134 - analytics.redshift_manager - INFO - Query successful. Rows returned: 36
+2026-02-06 23:00:13,424 - __main__ - INFO - Query executed. Rows returned: 36, Columns: ['campaign_name', 'year', 'month', 'revenue', 'spend', 'impressions', 'clicks', 'conversions']
+2026-02-06 23:00:13,432 - __main__ - INFO - Detected query type: time_series_monthly, KPI mode: trend_indicator
+2026-02-06 23:00:13,447 - __main__ - INFO - Displaying trend indicators
+2026-02-06 23:00:13,516 - __main__ - INFO - Displayed trend - Change: 59.2%
+2026-02-06 23:00:13,529 - __main__ - INFO - Displaying data table with shape: (36, 8), columns: ['Campaign Name', 'Year', 'Month', 'Revenue', 'Spend', 'Impressions', 'Clicks', 'Conversions']
+2026-02-06 23:00:13,548 - __main__ - INFO - Data table displayed successfully
+2026-02-06 23:00:26,889 - __main__ - INFO - User query: Show me monthly revenue trends
+2026-02-06 23:00:26,898 - __main__ - INFO - Generating SQL query...
+2026-02-06 23:00:26,903 - llm.sql_generator - INFO - Generating SQL for: Show me monthly revenue trends
+2026-02-06 23:00:59,346 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    cp.year,
+    ca.campaign_name,
+    cp.month,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+GROUP BY cp.year, ca.campaign_name, cp.month
+ORDER BY cp.year, cp.month;
+2026-02-06 23:00:59,348 - __main__ - INFO - SQL generated successfully. Query length: 394 characters
+2026-02-06 23:00:59,348 - __main__ - INFO - Executing query against Redshift...
+2026-02-06 23:01:05,442 - analytics.redshift_manager - INFO - Executing SQL: SELECT 
+    cp.year,
+    ca.campaign_name,
+    cp.month,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+GROUP BY cp.year, ca.campaign_name, cp.month
+ORDER BY cp.year, cp.month;
+2026-02-06 23:01:06,790 - analytics.redshift_manager - INFO - Query successful. Rows returned: 36
+2026-02-06 23:01:07,072 - __main__ - INFO - Query executed. Rows returned: 36, Columns: ['year', 'campaign_name', 'month', 'revenue', 'spend', 'impressions', 'clicks', 'conversions']
+2026-02-06 23:01:07,078 - __main__ - INFO - Detected query type: time_series_monthly, KPI mode: trend_indicator
+2026-02-06 23:01:07,089 - __main__ - INFO - Displaying trend indicators
+2026-02-06 23:01:07,129 - __main__ - INFO - Displayed trend - Change: 321.5%
+2026-02-06 23:01:07,145 - __main__ - INFO - Displaying data table with shape: (36, 8), columns: ['Year', 'Campaign Name', 'Month', 'Revenue', 'Spend', 'Impressions', 'Clicks', 'Conversions']
+2026-02-06 23:01:07,162 - __main__ - INFO - Data table displayed successfully
+2026-02-06 23:01:07,169 - __main__ - INFO - Generating line chart...
+2026-02-06 23:01:07,429 - __main__ - INFO - Visualization rendered successfully
+2026-02-07 12:17:42,434 - __main__ - INFO - User query: Show me monthly revenue trends
+2026-02-07 12:17:42,440 - __main__ - INFO - Generating SQL query...
+2026-02-07 12:17:42,441 - llm.sql_generator - INFO - Generating SQL for: Show me monthly revenue trends
+2026-02-07 12:24:49,783 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ca.campaign_name,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions,
+    (SUM(cp.revenue) - SUM(cp.spend)) / NULLIF(SUM(cp.spend), 0) AS roi
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+GROUP BY ca.campaign_name, MONTH(cp.date)
+ORDER BY ca.campaign_name, revenue DESC
+2026-02-07 12:24:49,803 - __main__ - INFO - SQL generated successfully. Query length: 449 characters
+2026-02-07 12:24:49,819 - __main__ - INFO - Executing query against Redshift...
+2026-02-07 12:24:55,185 - analytics.redshift_manager - INFO - Executing SQL: SELECT 
+    ca.campaign_name,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions,
+    (SUM(cp.revenue) - SUM(cp.spend)) / NULLIF(SUM(cp.spend), 0) AS roi
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+GROUP BY ca.campaign_name, MONTH(cp.date)
+ORDER BY ca.campaign_name, revenue DESC
+2026-02-07 12:24:56,038 - __main__ - ERROR - Error processing query: (psycopg2.errors.UndefinedFunction) function month(date) does not exist
+HINT:  No function matches the given name and argument types. You may need to add explicit type casts.
+
+[SQL: SELECT 
+    ca.campaign_name,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions,
+    (SUM(cp.revenue) - SUM(cp.spend)) / NULLIF(SUM(cp.spend), 0) AS roi
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+GROUP BY ca.campaign_name, MONTH(cp.date)
+ORDER BY ca.campaign_name, revenue DESC]
+(Background on this error at: https://sqlalche.me/e/14/f405)
+Traceback (most recent call last):
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\storage\in_memory_cache_storage_wrapper.py", line 87, in get
+    entry_bytes = self._read_from_mem_cache(key)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\storage\in_memory_cache_storage_wrapper.py", line 137, in _read_from_mem_cache
+    raise CacheStorageKeyNotFoundError("Key not found in mem cache")
+streamlit.runtime.caching.storage.cache_storage_protocol.CacheStorageKeyNotFoundError: Key not found in mem cache
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_data_api.py", line 634, in read_result
+    pickled_entry = self.storage.get(key)
+                    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\storage\in_memory_cache_storage_wrapper.py", line 89, in get
+    entry_bytes = self._persist_storage.get(key)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\storage\local_disk_cache_storage.py", line 155, in get
+    raise CacheStorageKeyNotFoundError(
+streamlit.runtime.caching.storage.cache_storage_protocol.CacheStorageKeyNotFoundError: Local disk cache storage is disabled (persist=None)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_utils.py", line 264, in _get_or_create_cached_value
+    cached_result = cache.read_result(value_key)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_data_api.py", line 636, in read_result
+    raise CacheKeyNotFoundError(str(e)) from e
+streamlit.runtime.caching.cache_errors.CacheKeyNotFoundError: Local disk cache storage is disabled (persist=None)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\storage\in_memory_cache_storage_wrapper.py", line 87, in get
+    entry_bytes = self._read_from_mem_cache(key)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\storage\in_memory_cache_storage_wrapper.py", line 137, in _read_from_mem_cache
+    raise CacheStorageKeyNotFoundError("Key not found in mem cache")
+streamlit.runtime.caching.storage.cache_storage_protocol.CacheStorageKeyNotFoundError: Key not found in mem cache
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_data_api.py", line 634, in read_result
+    pickled_entry = self.storage.get(key)
+                    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\storage\in_memory_cache_storage_wrapper.py", line 89, in get
+    entry_bytes = self._persist_storage.get(key)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\storage\local_disk_cache_storage.py", line 155, in get
+    raise CacheStorageKeyNotFoundError(
+streamlit.runtime.caching.storage.cache_storage_protocol.CacheStorageKeyNotFoundError: Local disk cache storage is disabled (persist=None)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_utils.py", line 312, in _handle_cache_miss
+    cached_result = cache.read_result(value_key)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_data_api.py", line 636, in read_result
+    raise CacheKeyNotFoundError(str(e)) from e
+streamlit.runtime.caching.cache_errors.CacheKeyNotFoundError: Local disk cache storage is disabled (persist=None)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\base.py", line 1910, in _execute_context
+    self.dialect.do_execute(
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\default.py", line 736, in do_execute
+    cursor.execute(statement, parameters)
+psycopg2.errors.UndefinedFunction: function month(date) does not exist
+HINT:  No function matches the given name and argument types. You may need to add explicit type casts.
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\tmp\Data_Analysis\genai-marketing-analytics\app.py", line 51, in <module>
+    df = run_query(generated_sql)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_utils.py", line 212, in wrapper
+    return cached_func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_utils.py", line 241, in __call__
+    return self._get_or_create_cached_value(args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_utils.py", line 267, in _get_or_create_cached_value
+    return self._handle_cache_miss(cache, value_key, func_args, func_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_utils.py", line 321, in _handle_cache_miss
+    computed_value = self._info.func(*func_args, **func_kwargs)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tmp\Data_Analysis\genai-marketing-analytics\analytics\redshift_manager.py", line 31, in run_query
+    result = conn.execute(text(query))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\base.py", line 1385, in execute
+    return meth(self, multiparams, params, _EMPTY_EXECUTION_OPTS)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\sql\elements.py", line 334, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\base.py", line 1577, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\base.py", line 1953, in _execute_context
+    self._handle_dbapi_exception(
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\base.py", line 2134, in _handle_dbapi_exception
+    util.raise_(
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\util\compat.py", line 211, in raise_
+    raise exception
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\base.py", line 1910, in _execute_context
+    self.dialect.do_execute(
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\default.py", line 736, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.ProgrammingError: (psycopg2.errors.UndefinedFunction) function month(date) does not exist
+HINT:  No function matches the given name and argument types. You may need to add explicit type casts.
+
+[SQL: SELECT 
+    ca.campaign_name,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions,
+    (SUM(cp.revenue) - SUM(cp.spend)) / NULLIF(SUM(cp.spend), 0) AS roi
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+GROUP BY ca.campaign_name, MONTH(cp.date)
+ORDER BY ca.campaign_name, revenue DESC]
+(Background on this error at: https://sqlalche.me/e/14/f405)
+2026-02-07 12:31:26,012 - __main__ - INFO - User query: Show me monthly revenue trends
+2026-02-07 12:31:26,016 - __main__ - INFO - Generating SQL query...
+2026-02-07 12:31:26,018 - llm.sql_generator - INFO - Generating SQL for: Show me monthly revenue trends
+2026-02-07 12:40:07,158 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    EXTRACT(YEAR FROM cp.date) AS year,
+    EXTRACT(MONTH FROM cp.date) AS month,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+GROUP BY EXTRACT(YEAR FROM cp.date), EXTRACT(MONTH FROM cp.date)
+ORDER BY year, month;
+2026-02-07 12:40:07,166 - __main__ - INFO - SQL generated successfully. Query length: 381 characters
+2026-02-07 12:40:07,168 - __main__ - INFO - Executing query against Redshift...
+2026-02-07 12:40:12,194 - analytics.redshift_manager - INFO - Executing SQL: SELECT 
+    EXTRACT(YEAR FROM cp.date) AS year,
+    EXTRACT(MONTH FROM cp.date) AS month,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+GROUP BY EXTRACT(YEAR FROM cp.date), EXTRACT(MONTH FROM cp.date)
+ORDER BY year, month;
+2026-02-07 12:40:13,303 - analytics.redshift_manager - INFO - Query successful. Rows returned: 29
+2026-02-07 12:40:13,607 - __main__ - INFO - Query executed. Rows returned: 29, Columns: ['year', 'month', 'revenue', 'spend', 'impressions', 'clicks', 'conversions']
+2026-02-07 12:40:13,621 - __main__ - INFO - Detected query type: time_series_monthly, KPI mode: trend_indicator
+2026-02-07 12:40:13,626 - __main__ - INFO - Displaying trend indicators
+2026-02-07 12:40:13,677 - __main__ - INFO - Displayed trend - Change: 114.5%
+2026-02-07 12:40:13,690 - __main__ - INFO - Displaying data table with shape: (29, 7), columns: ['Year', 'Month', 'Revenue', 'Spend', 'Impressions', 'Clicks', 'Conversions']
+2026-02-07 12:40:13,768 - __main__ - INFO - Data table displayed successfully
+2026-02-07 12:40:13,772 - __main__ - INFO - Pre-generating line chart...
+2026-02-07 12:40:21,875 - __main__ - INFO - Chart pre-generated successfully
+2026-02-07 12:40:21,940 - __main__ - INFO - Chart visualization displayed
+2026-02-07 12:54:45,370 - __main__ - INFO - User query: Which channels are most efficient?
+2026-02-07 12:54:45,375 - __main__ - INFO - Generating SQL query...
+2026-02-07 12:54:45,375 - llm.sql_generator - INFO - Generating SQL for: Which channels are most efficient?
+2026-02-07 13:03:03,909 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ch.channel_name,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.channels ch ON cp.channel_id = ch.channel_id
+WHERE cp.year = 2024
+GROUP BY ch.channel_name
+ORDER BY revenue DESC;
+2026-02-07 13:03:03,949 - __main__ - INFO - SQL generated successfully. Query length: 359 characters
+2026-02-07 13:03:03,972 - __main__ - INFO - Executing query against Redshift...
+2026-02-07 13:03:08,927 - analytics.redshift_manager - INFO - Executing SQL: SELECT 
+    ch.channel_name,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.channels ch ON cp.channel_id = ch.channel_id
+WHERE cp.year = 2024
+GROUP BY ch.channel_name
+ORDER BY revenue DESC;
+2026-02-07 13:03:10,096 - analytics.redshift_manager - INFO - Query successful. Rows returned: 3
+2026-02-07 13:03:10,382 - __main__ - INFO - Query executed. Rows returned: 3, Columns: ['channel_name', 'revenue', 'spend', 'impressions', 'clicks', 'conversions']
+2026-02-07 13:03:10,399 - __main__ - INFO - Detected query type: channel_analysis, KPI mode: all_kpis
+2026-02-07 13:03:10,406 - __main__ - INFO - Displaying all KPIs (executive summary mode)
+2026-02-07 13:03:10,463 - __main__ - INFO - Displayed 11 metrics in grid layout
+2026-02-07 13:03:10,466 - __main__ - INFO - Displaying data table with shape: (3, 6), columns: ['Channel Name', 'Revenue', 'Spend', 'Impressions', 'Clicks', 'Conversions']
+2026-02-07 13:03:10,483 - __main__ - INFO - Data table displayed successfully
+2026-02-07 13:03:10,485 - __main__ - INFO - Pre-generating bar chart...
+2026-02-07 13:03:10,684 - __main__ - INFO - Chart pre-generated successfully
+2026-02-07 13:03:10,696 - __main__ - INFO - Chart visualization displayed
+2026-02-07 13:50:18,127 - __main__ - INFO - User query: Show month-over-month revenue growth
+2026-02-07 13:50:18,131 - __main__ - INFO - Generating SQL query...
+2026-02-07 13:50:18,132 - llm.sql_generator - INFO - Generating SQL for: Show month-over-month revenue growth
+2026-02-07 13:56:09,236 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ca.campaign_name,
+    SUM(cp.revenue) AS revenue_2024_q1,
+    SUM(cp.revenue) AS revenue_2024_q2,
+    (SUM(cp.revenue_2024_q2) - SUM(cp.revenue_2024_q1)) / NULLIF(SUM(cp.revenue_2024_q2), 0) - 
+    (SUM(cp.revenue_2023_q1) - SUM(cp.revenue_2023_q2)) / NULLIF(SUM(cp.revenue_2023_q2), 0) AS month_over_month_growth
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+WHERE 
+    cp.year = 2024 AND cp.month IN (1, 2)
+GROUP BY ca.campaign_name, cp.revenue_2024_q1, cp.revenue_2023_q1, cp.revenue_2023_q2
+ORDER BY ca.campaign_name, month_over_month_growth DESC;
+2026-02-07 13:56:09,239 - __main__ - INFO - SQL generated successfully. Query length: 613 characters
+2026-02-07 13:56:09,239 - __main__ - INFO - Executing query against Redshift...
+2026-02-07 13:56:14,675 - analytics.redshift_manager - INFO - Executing SQL: SELECT 
+    ca.campaign_name,
+    SUM(cp.revenue) AS revenue_2024_q1,
+    SUM(cp.revenue) AS revenue_2024_q2,
+    (SUM(cp.revenue_2024_q2) - SUM(cp.revenue_2024_q1)) / NULLIF(SUM(cp.revenue_2024_q2), 0) - 
+    (SUM(cp.revenue_2023_q1) - SUM(cp.revenue_2023_q2)) / NULLIF(SUM(cp.revenue_2023_q2), 0) AS month_over_month_growth
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+WHERE 
+    cp.year = 2024 AND cp.month IN (1, 2)
+GROUP BY ca.campaign_name, cp.revenue_2024_q1, cp.revenue_2023_q1, cp.revenue_2023_q2
+ORDER BY ca.campaign_name, month_over_month_growth DESC;
+2026-02-07 13:56:15,923 - __main__ - ERROR - Error processing query: (psycopg2.errors.UndefinedColumn) column cp.revenue_2024_q2 does not exist
+
+[SQL: SELECT 
+    ca.campaign_name,
+    SUM(cp.revenue) AS revenue_2024_q1,
+    SUM(cp.revenue) AS revenue_2024_q2,
+    (SUM(cp.revenue_2024_q2) - SUM(cp.revenue_2024_q1)) / NULLIF(SUM(cp.revenue_2024_q2), 0) - 
+    (SUM(cp.revenue_2023_q1) - SUM(cp.revenue_2023_q2)) / NULLIF(SUM(cp.revenue_2023_q2), 0) AS month_over_month_growth
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+WHERE 
+    cp.year = 2024 AND cp.month IN (1, 2)
+GROUP BY ca.campaign_name, cp.revenue_2024_q1, cp.revenue_2023_q1, cp.revenue_2023_q2
+ORDER BY ca.campaign_name, month_over_month_growth DESC;]
+(Background on this error at: https://sqlalche.me/e/14/f405)
+Traceback (most recent call last):
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\storage\in_memory_cache_storage_wrapper.py", line 87, in get
+    entry_bytes = self._read_from_mem_cache(key)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\storage\in_memory_cache_storage_wrapper.py", line 137, in _read_from_mem_cache
+    raise CacheStorageKeyNotFoundError("Key not found in mem cache")
+streamlit.runtime.caching.storage.cache_storage_protocol.CacheStorageKeyNotFoundError: Key not found in mem cache
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_data_api.py", line 634, in read_result
+    pickled_entry = self.storage.get(key)
+                    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\storage\in_memory_cache_storage_wrapper.py", line 89, in get
+    entry_bytes = self._persist_storage.get(key)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\storage\local_disk_cache_storage.py", line 155, in get
+    raise CacheStorageKeyNotFoundError(
+streamlit.runtime.caching.storage.cache_storage_protocol.CacheStorageKeyNotFoundError: Local disk cache storage is disabled (persist=None)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_utils.py", line 264, in _get_or_create_cached_value
+    cached_result = cache.read_result(value_key)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_data_api.py", line 636, in read_result
+    raise CacheKeyNotFoundError(str(e)) from e
+streamlit.runtime.caching.cache_errors.CacheKeyNotFoundError: Local disk cache storage is disabled (persist=None)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\storage\in_memory_cache_storage_wrapper.py", line 87, in get
+    entry_bytes = self._read_from_mem_cache(key)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\storage\in_memory_cache_storage_wrapper.py", line 137, in _read_from_mem_cache
+    raise CacheStorageKeyNotFoundError("Key not found in mem cache")
+streamlit.runtime.caching.storage.cache_storage_protocol.CacheStorageKeyNotFoundError: Key not found in mem cache
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_data_api.py", line 634, in read_result
+    pickled_entry = self.storage.get(key)
+                    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\storage\in_memory_cache_storage_wrapper.py", line 89, in get
+    entry_bytes = self._persist_storage.get(key)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\storage\local_disk_cache_storage.py", line 155, in get
+    raise CacheStorageKeyNotFoundError(
+streamlit.runtime.caching.storage.cache_storage_protocol.CacheStorageKeyNotFoundError: Local disk cache storage is disabled (persist=None)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_utils.py", line 312, in _handle_cache_miss
+    cached_result = cache.read_result(value_key)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_data_api.py", line 636, in read_result
+    raise CacheKeyNotFoundError(str(e)) from e
+streamlit.runtime.caching.cache_errors.CacheKeyNotFoundError: Local disk cache storage is disabled (persist=None)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\base.py", line 1910, in _execute_context
+    self.dialect.do_execute(
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\default.py", line 736, in do_execute
+    cursor.execute(statement, parameters)
+psycopg2.errors.UndefinedColumn: column cp.revenue_2024_q2 does not exist
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\tmp\Data_Analysis\genai-marketing-analytics\app.py", line 51, in <module>
+    df = run_query(generated_sql)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_utils.py", line 212, in wrapper
+    return cached_func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_utils.py", line 241, in __call__
+    return self._get_or_create_cached_value(args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_utils.py", line 267, in _get_or_create_cached_value
+    return self._handle_cache_miss(cache, value_key, func_args, func_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\streamlit\runtime\caching\cache_utils.py", line 321, in _handle_cache_miss
+    computed_value = self._info.func(*func_args, **func_kwargs)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tmp\Data_Analysis\genai-marketing-analytics\analytics\redshift_manager.py", line 31, in run_query
+    result = conn.execute(text(query))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\base.py", line 1385, in execute
+    return meth(self, multiparams, params, _EMPTY_EXECUTION_OPTS)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\sql\elements.py", line 334, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\base.py", line 1577, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\base.py", line 1953, in _execute_context
+    self._handle_dbapi_exception(
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\base.py", line 2134, in _handle_dbapi_exception
+    util.raise_(
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\util\compat.py", line 211, in raise_
+    raise exception
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\base.py", line 1910, in _execute_context
+    self.dialect.do_execute(
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\sqlalchemy\engine\default.py", line 736, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.ProgrammingError: (psycopg2.errors.UndefinedColumn) column cp.revenue_2024_q2 does not exist
+
+[SQL: SELECT 
+    ca.campaign_name,
+    SUM(cp.revenue) AS revenue_2024_q1,
+    SUM(cp.revenue) AS revenue_2024_q2,
+    (SUM(cp.revenue_2024_q2) - SUM(cp.revenue_2024_q1)) / NULLIF(SUM(cp.revenue_2024_q2), 0) - 
+    (SUM(cp.revenue_2023_q1) - SUM(cp.revenue_2023_q2)) / NULLIF(SUM(cp.revenue_2023_q2), 0) AS month_over_month_growth
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+WHERE 
+    cp.year = 2024 AND cp.month IN (1, 2)
+GROUP BY ca.campaign_name, cp.revenue_2024_q1, cp.revenue_2023_q1, cp.revenue_2023_q2
+ORDER BY ca.campaign_name, month_over_month_growth DESC;]
+(Background on this error at: https://sqlalche.me/e/14/f405)
+2026-02-07 21:51:59,186 - __main__ - INFO - User query: Break down revenue by campaign and SKU
+2026-02-07 21:51:59,190 - __main__ - INFO - Generating SQL query...
+2026-02-07 21:51:59,191 - llm.sql_generator - INFO - Generating SQL for: Break down revenue by campaign and SKU
+2026-02-07 21:56:35,707 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ca.campaign_name,
+    cp.product_sku,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+GROUP BY ca.campaign_name, cp.product_sku
+2026-02-07 21:56:35,709 - __main__ - INFO - SQL generated successfully. Query length: 356 characters
+2026-02-07 21:56:35,710 - __main__ - INFO - Executing query against Redshift...
+2026-02-07 21:56:41,367 - analytics.redshift_manager - INFO - Executing SQL: SELECT 
+    ca.campaign_name,
+    cp.product_sku,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+GROUP BY ca.campaign_name, cp.product_sku
+2026-02-07 21:56:42,699 - analytics.redshift_manager - INFO - Query successful. Rows returned: 13
+2026-02-07 21:56:43,050 - __main__ - INFO - Query executed. Rows returned: 13, Columns: ['campaign_name', 'product_sku', 'revenue', 'spend', 'impressions', 'clicks', 'conversions']
+2026-02-07 21:56:43,065 - __main__ - INFO - Detected query type: campaign_analysis, KPI mode: top_performer
+2026-02-07 21:56:43,067 - __main__ - INFO - Displaying top performer
+2026-02-07 21:56:43,084 - __main__ - INFO - Displayed top performer: New Year Brand Push
+2026-02-07 21:56:43,092 - __main__ - INFO - Displaying data table with shape: (13, 7), columns: ['Campaign Name', 'Product SKU', 'Revenue', 'Spend', 'Impressions', 'Clicks', 'Conversions']
+2026-02-07 21:56:43,183 - __main__ - INFO - Data table displayed successfully
+2026-02-07 21:56:43,184 - __main__ - INFO - Pre-generating bar chart...
+2026-02-07 21:56:48,709 - __main__ - INFO - Chart pre-generated successfully
+2026-02-07 21:56:48,738 - __main__ - INFO - Chart visualization displayed
+2026-02-07 22:52:02,882 - __main__ - INFO - User query: Break down revenue by campaign and SKU
+2026-02-07 22:52:02,884 - __main__ - INFO - Generating SQL query...
+2026-02-07 22:52:02,885 - llm.sql_generator - INFO - Generating SQL for: Break down revenue by campaign and SKU
+2026-02-07 22:52:29,027 - __main__ - INFO - User query: Break down revenue by campaign and SKU
+2026-02-07 22:52:29,031 - __main__ - INFO - Generating SQL query...
+2026-02-07 22:52:29,032 - llm.sql_generator - INFO - Generating SQL for: Break down revenue by campaign and SKU
+2026-02-08 09:31:51,310 - __main__ - INFO - User query: Break down revenue by campaign and SKU
+2026-02-08 09:31:51,312 - __main__ - INFO - Generating SQL query...
+2026-02-08 09:31:51,313 - llm.sql_generator - INFO - Generating SQL for: Break down revenue by campaign and SKU
+2026-02-08 09:35:39,688 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ca.campaign_name,
+    cp.product_sku,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+GROUP BY ca.campaign_name, cp.product_sku
+ORDER BY ca.campaign_name, revenue DESC;
+2026-02-08 09:35:39,689 - __main__ - INFO - SQL generated successfully. Query length: 397 characters
+2026-02-08 09:35:39,690 - __main__ - INFO - Executing query against Redshift...
+2026-02-08 09:35:57,730 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ca.campaign_name,
+    cp.product_sku,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+GROUP BY ca.campaign_name, cp.product_sku
+2026-02-08 09:35:57,732 - __main__ - INFO - SQL generated successfully. Query length: 356 characters
+2026-02-08 09:35:57,732 - __main__ - INFO - Executing query against Redshift...
+2026-02-08 09:36:09,926 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ca.campaign_name,
+    cp.product_sku,
+    SUM(cp.revenue) AS revenue
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+GROUP BY ca.campaign_name, cp.product_sku
+2026-02-08 09:36:09,926 - __main__ - INFO - SQL generated successfully. Query length: 218 characters
+2026-02-08 09:36:09,929 - __main__ - INFO - Executing query against Redshift...
+2026-02-08 09:36:15,088 - analytics.redshift_manager - INFO - Executing SQL: SELECT 
+    ca.campaign_name,
+    cp.product_sku,
+    SUM(cp.revenue) AS revenue
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+GROUP BY ca.campaign_name, cp.product_sku
+2026-02-08 09:36:16,311 - analytics.redshift_manager - INFO - Query successful. Rows returned: 13
+2026-02-08 09:36:16,600 - __main__ - INFO - Query executed. Rows returned: 13, Columns: ['campaign_name', 'product_sku', 'revenue']
+2026-02-08 09:36:16,614 - __main__ - INFO - Detected query type: campaign_analysis, KPI mode: top_performer
+2026-02-08 09:36:16,617 - __main__ - INFO - Displaying top performer
+2026-02-08 09:36:16,626 - __main__ - INFO - Displayed top performer: New Year Brand Push
+2026-02-08 09:36:16,634 - __main__ - INFO - Displaying data table with shape: (13, 3), columns: ['Campaign Name', 'Product SKU', 'Revenue']
+2026-02-08 09:36:16,745 - __main__ - INFO - Data table displayed successfully
+2026-02-08 09:36:16,747 - __main__ - INFO - Pre-generating bar chart...
+2026-02-08 09:36:16,834 - __main__ - INFO - Chart pre-generated successfully
+2026-02-08 09:36:16,841 - __main__ - INFO - Chart visualization displayed
+2026-02-08 11:24:03,109 - __main__ - INFO - User query: Break down revenue by campaign and SKU
+2026-02-08 11:24:03,109 - __main__ - INFO - Generating SQL query...
+2026-02-08 11:24:03,111 - llm.sql_generator - INFO - Generating SQL for: Break down revenue by campaign and SKU
+2026-02-08 11:25:33,488 - __main__ - INFO - User query: Break down revenue by campaign and SKU
+2026-02-08 11:25:33,494 - __main__ - INFO - Generating SQL query...
+2026-02-08 11:25:33,494 - llm.sql_generator - INFO - Generating SQL for: Break down revenue by campaign and SKU
+2026-02-08 12:15:56,018 - __main__ - INFO - User query: Break down revenue by campaign and SKU
+2026-02-08 12:15:56,021 - __main__ - INFO - Generating SQL query...
+2026-02-08 12:15:56,021 - llm.sql_generator - INFO - Generating SQL for: Break down revenue by campaign and SKU
+2026-02-08 12:17:03,819 - __main__ - ERROR - Error processing query: Server disconnected without sending a response.
+Traceback (most recent call last):
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\httpcore\_sync\connection.py", line 103, in handle_request
+    return self._connection.handle_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\httpcore\_sync\http11.py", line 136, in handle_request
+    raise exc
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\httpcore\_sync\http11.py", line 106, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\httpcore\_sync\http11.py", line 177, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\httpcore\_sync\http11.py", line 231, in _receive_event
+    raise RemoteProtocolError(msg)
+httpcore.RemoteProtocolError: Server disconnected without sending a response.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\tmp\Data_Analysis\genai-marketing-analytics\app.py", line 46, in <module>
+    generated_sql = generate_sql(user_input)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tmp\Data_Analysis\genai-marketing-analytics\llm\sql_generator.py", line 10, in generate_sql
+    response = ollama.chat(
+               ^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\ollama\_client.py", line 365, in chat
+    return self._request(
+           ^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\ollama\_client.py", line 189, in _request
+    return cls(**self._request_raw(*args, **kwargs).json())
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\ollama\_client.py", line 129, in _request_raw
+    r = self._client.request(*args, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+  File "C:\Users\Sanjay\anaconda3\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "C:\Users\Sanjay\anaconda3\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.RemoteProtocolError: Server disconnected without sending a response.
+2026-02-08 15:30:36,519 - __main__ - INFO - User query: Break down revenue by campaign and SKU
+2026-02-08 15:30:36,541 - __main__ - INFO - Generating SQL query...
+2026-02-08 15:30:36,545 - llm.sql_generator - INFO - Generating SQL for: Break down revenue by campaign and SKU
+2026-02-08 15:31:03,326 - __main__ - INFO - User query: Break down revenue by campaign and SKU
+2026-02-08 15:31:03,332 - __main__ - INFO - Generating SQL query...
+2026-02-08 15:31:03,333 - llm.sql_generator - INFO - Generating SQL for: Break down revenue by campaign and SKU
+2026-02-08 15:32:24,194 - __main__ - INFO - User query: Break down revenue by campaign and SKU
+2026-02-08 15:32:24,197 - __main__ - INFO - Generating SQL query...
+2026-02-08 15:32:24,198 - llm.sql_generator - INFO - Generating SQL for: Break down revenue by campaign and SKU
+2026-02-08 15:38:41,387 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ca.campaign_name,
+    cp.product_sku,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+GROUP BY ca.campaign_name, cp.product_sku
+2026-02-08 15:38:41,411 - __main__ - INFO - SQL generated successfully. Query length: 356 characters
+2026-02-08 15:38:41,411 - __main__ - INFO - Executing query against Redshift...
+2026-02-08 15:39:09,597 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ca.campaign_name,
+    cp.product_sku,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+GROUP BY ca.campaign_name, cp.product_sku
+2026-02-08 15:39:09,599 - __main__ - INFO - SQL generated successfully. Query length: 356 characters
+2026-02-08 15:39:09,600 - __main__ - INFO - Executing query against Redshift...
+2026-02-08 15:39:40,496 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ca.campaign_name,
+    cp.product_sku,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+GROUP BY ca.campaign_name, cp.product_sku
+ORDER BY ca.campaign_name, revenue DESC;
+2026-02-08 15:39:40,497 - __main__ - INFO - SQL generated successfully. Query length: 397 characters
+2026-02-08 15:39:40,497 - __main__ - INFO - Executing query against Redshift...
+2026-02-08 15:39:46,525 - analytics.redshift_manager - INFO - Executing SQL: SELECT 
+    ca.campaign_name,
+    cp.product_sku,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+GROUP BY ca.campaign_name, cp.product_sku
+ORDER BY ca.campaign_name, revenue DESC;
+2026-02-08 15:39:47,916 - analytics.redshift_manager - INFO - Query successful. Rows returned: 13
+2026-02-08 15:39:48,261 - __main__ - INFO - Query executed. Rows returned: 13, Columns: ['campaign_name', 'product_sku', 'revenue', 'spend', 'impressions', 'clicks', 'conversions']
+2026-02-08 15:39:48,284 - __main__ - INFO - Detected query type: campaign_analysis, KPI mode: top_performer
+2026-02-08 15:39:48,287 - __main__ - INFO - Displaying top performer
+2026-02-08 15:39:48,308 - __main__ - INFO - Displayed top performer: Back to School Sale
+2026-02-08 15:39:48,316 - __main__ - INFO - Displaying data table with shape: (13, 7), columns: ['Campaign Name', 'Product SKU', 'Revenue', 'Spend', 'Impressions', 'Clicks', 'Conversions']
+2026-02-08 15:39:48,425 - __main__ - INFO - Data table displayed successfully
+2026-02-08 15:39:48,427 - __main__ - INFO - Pre-generating bar chart...
+2026-02-08 15:39:48,600 - __main__ - INFO - Chart pre-generated successfully
+2026-02-08 15:39:48,617 - __main__ - INFO - Chart visualization displayed
+2026-02-08 16:58:02,549 - __main__ - INFO - User query: Break down revenue by campaign and SKU
+2026-02-08 16:58:02,561 - __main__ - INFO - Generating SQL query...
+2026-02-08 16:58:02,561 - llm.sql_generator - INFO - Generating SQL for: Break down revenue by campaign and SKU
+2026-02-08 16:59:01,049 - __main__ - INFO - User query: Break down revenue by campaign and SKU
+2026-02-08 16:59:01,054 - __main__ - INFO - Generating SQL query...
+2026-02-08 16:59:01,055 - llm.sql_generator - INFO - Generating SQL for: Break down revenue by campaign and SKU
+2026-02-08 17:31:55,813 - __main__ - INFO - User query: Break down revenue by campaign and SKU
+2026-02-08 17:31:55,817 - __main__ - INFO - Generating SQL query...
+2026-02-08 17:31:55,817 - llm.sql_generator - INFO - Generating SQL for: Break down revenue by campaign and SKU
+2026-02-08 17:36:10,467 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ca.campaign_name,
+    cp.product_sku,
+    SUM(cp.revenue) AS revenue
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+GROUP BY ca.campaign_name, cp.product_sku
+ORDER BY ca.campaign_name, revenue DESC
+2026-02-08 17:36:10,505 - __main__ - INFO - SQL generated successfully. Query length: 258 characters
+2026-02-08 17:36:10,511 - __main__ - INFO - Executing query against Redshift...
+2026-02-08 17:36:31,280 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ca.campaign_name,
+    cp.product_sku,
+    SUM(cp.revenue) AS revenue,
+    (SUM(cp.revenue) - SUM(cp.spend)) / NULLIF(SUM(cp.spend), 0) AS roi
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+GROUP BY ca.campaign_name, cp.product_sku
+ORDER BY revenue DESC;
+2026-02-08 17:36:31,281 - __main__ - INFO - SQL generated successfully. Query length: 314 characters
+2026-02-08 17:36:31,281 - __main__ - INFO - Executing query against Redshift...
+2026-02-08 17:36:36,155 - analytics.redshift_manager - INFO - Executing SQL: SELECT 
+    ca.campaign_name,
+    cp.product_sku,
+    SUM(cp.revenue) AS revenue,
+    (SUM(cp.revenue) - SUM(cp.spend)) / NULLIF(SUM(cp.spend), 0) AS roi
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+GROUP BY ca.campaign_name, cp.product_sku
+ORDER BY revenue DESC;
+2026-02-08 17:36:37,470 - analytics.redshift_manager - INFO - Query successful. Rows returned: 13
+2026-02-08 17:36:37,786 - __main__ - INFO - Query executed. Rows returned: 13, Columns: ['campaign_name', 'product_sku', 'revenue', 'roi']
+2026-02-08 17:36:37,795 - __main__ - INFO - Detected query type: campaign_analysis, KPI mode: top_performer
+2026-02-08 17:36:37,797 - __main__ - INFO - Displaying top performer
+2026-02-08 17:36:37,802 - __main__ - INFO - Displayed top performer: New Customer Acquisition
+2026-02-08 17:36:37,807 - __main__ - INFO - Displaying data table with shape: (13, 4), columns: ['Campaign Name', 'Product SKU', 'Revenue', 'ROI']
+2026-02-08 17:36:37,855 - __main__ - INFO - Data table displayed successfully
+2026-02-08 17:36:37,856 - __main__ - INFO - Pre-generating bar chart...
+2026-02-08 17:36:37,917 - __main__ - INFO - Chart pre-generated successfully
+2026-02-08 17:36:37,924 - __main__ - INFO - Chart visualization displayed
+2026-02-08 18:51:39,217 - __main__ - INFO - User query: Break down revenue by campaign and SKU
+2026-02-08 18:51:39,244 - __main__ - INFO - Generating SQL query...
+2026-02-08 18:51:39,247 - llm.sql_generator - INFO - Generating SQL for: Break down revenue by campaign and SKU
+2026-02-08 20:45:21,800 - __main__ - INFO - User query: Break down revenue by campaign and SKU
+2026-02-08 20:45:21,803 - __main__ - INFO - Generating SQL query...
+2026-02-08 20:45:21,804 - llm.sql_generator - INFO - Generating SQL for: Break down revenue by campaign and SKU
+2026-02-08 20:45:35,206 - __main__ - INFO - User query: Break down revenue by campaign and SKU
+2026-02-08 20:45:35,237 - __main__ - INFO - Generating SQL query...
+2026-02-08 20:45:35,238 - llm.sql_generator - INFO - Generating SQL for: Break down revenue by campaign and SKU
+2026-02-08 20:50:09,293 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ca.campaign_name,
+    cp.product_sku,
+    SUM(cp.revenue) AS revenue,
+    SUM(cp.spend) AS spend,
+    SUM(cp.impressions) AS impressions,
+    SUM(cp.clicks) AS clicks,
+    SUM(cp.conversions) AS conversions
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+GROUP BY ca.campaign_name, cp.product_sku
+2026-02-08 20:50:09,321 - __main__ - INFO - SQL generated successfully. Query length: 356 characters
+2026-02-08 20:50:09,326 - __main__ - INFO - Executing query against Redshift...
+2026-02-08 20:50:35,909 - llm.sql_generator - INFO - Generated SQL: SELECT 
+    ca.campaign_name,
+    cp.product_sku,
+    SUM(cp.revenue) AS revenue,
+    (SUM(cp.revenue) - SUM(cp.spend)) / NULLIF(SUM(cp.spend), 0) AS roi
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+GROUP BY ca.campaign_name, cp.product_sku
+ORDER BY ca.campaign_name, revenue DESC;
+2026-02-08 20:50:35,911 - __main__ - INFO - SQL generated successfully. Query length: 332 characters
+2026-02-08 20:50:35,913 - __main__ - INFO - Executing query against Redshift...
+2026-02-08 20:50:40,483 - analytics.redshift_manager - INFO - Executing SQL: SELECT 
+    ca.campaign_name,
+    cp.product_sku,
+    SUM(cp.revenue) AS revenue,
+    (SUM(cp.revenue) - SUM(cp.spend)) / NULLIF(SUM(cp.spend), 0) AS roi
+FROM sanjay.campaign_performance cp
+JOIN sanjay.campaigns ca ON cp.campaign_id = ca.campaign_id
+GROUP BY ca.campaign_name, cp.product_sku
+ORDER BY ca.campaign_name, revenue DESC;
+2026-02-08 20:50:41,722 - analytics.redshift_manager - INFO - Query successful. Rows returned: 13
+2026-02-08 20:50:41,999 - __main__ - INFO - Query executed. Rows returned: 13, Columns: ['campaign_name', 'product_sku', 'revenue', 'roi']
+2026-02-08 20:50:42,018 - __main__ - INFO - Detected query type: campaign_analysis, KPI mode: top_performer
+2026-02-08 20:50:42,024 - __main__ - INFO - Displaying top performer
+2026-02-08 20:50:42,035 - __main__ - INFO - Displayed top performer: Back to School Sale
+2026-02-08 20:50:42,040 - __main__ - INFO - Displaying data table with shape: (13, 4), columns: ['Campaign Name', 'Product SKU', 'Revenue', 'ROI']
+2026-02-08 20:50:42,113 - __main__ - INFO - Data table displayed successfully
+2026-02-08 20:50:42,114 - __main__ - INFO - Pre-generating bar chart...
+2026-02-08 20:50:42,195 - __main__ - INFO - Chart pre-generated successfully
+2026-02-08 20:50:42,203 - __main__ - INFO - Chart visualization displayed
